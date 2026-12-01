@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AdventOfCode2026.vcxproj" Id="c53b3970-43c6-4dbf-81fe-8e4b43080fd3" />
+</Solution>
