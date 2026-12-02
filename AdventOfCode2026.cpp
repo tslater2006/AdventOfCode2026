@@ -5,10 +5,8 @@
 
 int main()
 {
-	Day1 day1(true);
-	day1.Init();
-	day1.SolvePart1();
-	day1.SolvePart2();
+	Day1 day1 = Day1(false);
+	day1.Run();
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu

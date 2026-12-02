@@ -5,34 +5,43 @@
 #include <vector>
 #include <iostream>
 
+#include "Utilities.h"
+
 Day::Day(int day, bool testFile)
 {
-	if (testFile) {
-		ReadInputFileAsLines(("inputs\\Day" + std::to_string(day) + "_test.txt").c_str());
-	}
-	else {
-		ReadInputFileAsLines(("inputs\\Day" + std::to_string(day) + ".txt").c_str());
-	}
+	DayNumber = day;
+	UseTestFile = testFile;
+}
+std::string Day::GetFileName()
+{
+	return "inputs\\Day" + std::to_string(DayNumber) + (UseTestFile ? "_test.txt" : ".txt");
 }
 
-void Day::ReadInputFileAsLines(const char* fileName)
+void Day::Run()
 {
-	std::ifstream file(fileName);
-	if (file.is_open()) {
-		std::string line;
-		while (std::getline(file, line)) {
-			InputLines.push_back(line);
-		}
-		file.close();
-	}
+	Init();
+	std::cout << "Running Day" << DayNumber << (UseTestFile ? " (test file)" : "") << std::endl;
+
+	std::string part1Answer = SolvePart1();
+
+	std::cout << "Day" << DayNumber << " Part1 Answer: " << part1Answer << std::endl;
+
+	std::string part2Answer = SolvePart2();
+	std::cout << "Day" << DayNumber << " Part2 Answer: " << part2Answer << std::endl;
 }
 
-void Day::SolvePart1()
+void Day::Init()
 {
-	std::cout << "[NOT IMPLEMENTED]" << std::endl;
+	
+	ReadInputFileAsLines(InputLines, GetFileName());
 }
 
-void Day::SolvePart2()
+std::string Day::SolvePart1()
 {
-	std::cout << "[NOT IMPLEMENTED]" << std::endl;
+	return "[NOT IMPLEMENTED]";
+}
+
+std::string Day::SolvePart2()
+{
+	return "[NOT IMPLEMENTED]";
 }
