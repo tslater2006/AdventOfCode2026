@@ -30,6 +30,12 @@
     <ClCompile Include="Utilities.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="Day2.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Day3.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Day.h">
@@ -41,13 +47,22 @@
     <ClInclude Include="Utilities.h">
       <Filter>Source Files</Filter>
     </ClInclude>
+    <ClInclude Include="Day2.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Day3.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <CopyFileToFolders Include="inputs\Day1.txt">
-      <Filter>Inputs</Filter>
-    </CopyFileToFolders>
-    <CopyFileToFolders Include="inputs\Day1_test.txt">
-      <Filter>Inputs</Filter>
-    </CopyFileToFolders>
+    <CopyFileToFolders Include="@(_inputFiles)" />
+    <CopyFileToFolders Include="@(_inputFiles)" />
+    <CopyFileToFolders Include="@(_inputFiles)" />
+    <CopyFileToFolders Include="@(_inputFiles)" />
+    <CopyFileToFolders Include="@(_inputFiles)" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="inputs\Day3_test.txt" />
+    <Text Include="inputs\Day3.txt" />
   </ItemGroup>
 </Project>

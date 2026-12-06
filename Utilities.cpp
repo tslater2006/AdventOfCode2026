@@ -25,3 +25,15 @@ void ReadInputFileAsNumbers(std::vector<int>& InputNumbers, std::string fileName
 		file.close();
 	}
 }
+
+void ReadInputFileAsString(std::string& InputString, std::string fileName)
+{
+	std::ifstream file(fileName);
+	if (file.is_open()) {
+		std::string line;
+		while (std::getline(file, line)) {
+			InputString += line + "\n";
+		}
+		file.close();
+	}
+}

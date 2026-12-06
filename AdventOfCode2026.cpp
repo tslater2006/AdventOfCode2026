@@ -2,11 +2,19 @@
 //
 
 #include "Day1.h"
+#include "Day2.h" 
+#include "Day3.h"
 
 int main()
 {
 	Day1 day1 = Day1(false);
 	day1.Run();
+
+	Day2 day2 = Day2(false);
+	day2.Run();
+
+	Day3 day3 = Day3(false);
+	day3.Run();
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
