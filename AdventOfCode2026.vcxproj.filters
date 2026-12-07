@@ -36,6 +36,9 @@
     <ClCompile Include="Day3.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="Day5.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Day.h">
@@ -53,6 +56,9 @@
     <ClInclude Include="Day3.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="Day5.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <CopyFileToFolders Include="@(_inputFiles)" />
@@ -64,5 +70,7 @@
   <ItemGroup>
     <Text Include="inputs\Day3_test.txt" />
     <Text Include="inputs\Day3.txt" />
+    <Text Include="inputs\Day5_test.txt" />
+    <Text Include="inputs\Day5.txt" />
   </ItemGroup>
 </Project>
