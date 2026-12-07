@@ -5,6 +5,7 @@
 #include "Day2.h" 
 #include "Day3.h"
 #include "Day5.h"
+#include "Day6.h"
 
 int main()
 {
@@ -19,6 +20,9 @@ int main()
 
 	Day5 day5 = Day5(false);
 	day5.Run();
+
+	Day6 day6 = Day6(false);
+	day6.Run();
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu

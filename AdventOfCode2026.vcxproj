@@ -145,6 +145,7 @@
     <ClCompile Include="Day2.cpp" />
     <ClCompile Include="Day3.cpp" />
     <ClCompile Include="Day5.cpp" />
+    <ClCompile Include="Day6.cpp" />
     <ClCompile Include="Utilities.cpp" />
   </ItemGroup>
   <ItemGroup>
@@ -153,6 +154,7 @@
     <ClInclude Include="Day2.h" />
     <ClInclude Include="Day3.h" />
     <ClInclude Include="Day5.h" />
+    <ClInclude Include="Day6.h" />
     <ClInclude Include="Utilities.h" />
   </ItemGroup>
   <ItemGroup>
@@ -171,6 +173,8 @@
     <Text Include="inputs\Day3_test.txt" />
     <Text Include="inputs\Day5.txt" />
     <Text Include="inputs\Day5_test.txt" />
+    <Text Include="inputs\Day6.txt" />
+    <Text Include="inputs\Day6_test.txt" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
